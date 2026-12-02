@@ -1,4 +1,4 @@
-# Erudite v1.0
+# Erudite v1.1
 
 A free AI helper for **Roblox Studio** on **Windows 11** and **Windows 10**. It reads and edits your open game (scripts, parts, GUIs), tests ideas, and can attack your own game to find exploit holes. It works with any game.
 
@@ -11,7 +11,8 @@ Erudite runs on Google's free Gemini model (`gemini-3.5-flash-lite`), so it is f
 - Windows 11, or Windows 10 (not tested on Windows 10 yet)
 - Roblox Studio (latest version)
 - [Node.js](https://nodejs.org)
-- Claude Code (install it from its official website it'll ask you to run "irm https://claude.ai/install.ps1 | iex" on your terminal)
+- The free command-line tool that Erudite is built on. Open PowerShell and run: `irm https://claude.ai/install.ps1 | iex` (this is the official installer from its website)
+- [Git for Windows](https://git-scm.com/downloads/win) (recommended: the tool can use it to run commands more reliably)
 - A free Gemini key from https://aistudio.google.com/apikey
 - Windows Terminal, free from the Microsoft Store (usually already on Windows 11, but not on Windows 10)
 
@@ -29,11 +30,12 @@ Never share your key with anyone or paste it into a chat.
 
 | Command | What it does |
 |---|---|
-| `/cards` | Opens the CARDS folder and lists your cards  |
+| `/cards` | Opens the CARDS folder and lists your cards |
 | `/cardadd` | Adds a card to your game. Type a note after `//` |
 | `/exploit` | Attacks your own game, ranks the holes, then fixes them |
 | `/huhgame` | Scrambles your game's client code so it is harder to read (backs up first) |
 | `/rollback` | Undoes the last change Erudite made |
+| `/studui` | Builds bright cartoon "stud style" menus (shops, buttons, money counters) |
 
 ## Lessons
 
@@ -44,7 +46,7 @@ When you tell Erudite it was wrong, or it uses a tool that does not exist, it mu
 - Studio must be open with a game loaded, or Erudite says it cannot find Studio.
 - Erudite can read and change your open game. Only use it on games you own, and keep a backup.
 - If Windows blocks a file, unblock the zip first (step 1).
-- The card-maker-prompt.txt is a prompt for other ais to make cards!
+- The card-maker-prompt.txt is a prompt for other AIs to make cards.
 
 ## License
 
