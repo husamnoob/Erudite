@@ -33,3 +33,7 @@ mac-look.json
 Thumbs.db
 Desktop.ini
 .obsidian/
+
+# Personal skills (stay on my PC, not in the release)
+.claude/skills/roblox-3d-model/
+.claude/skills/roblox-texture-gen/
