@@ -1,0 +1,35 @@
+# Erudite - files that should not be uploaded to GitHub
+
+# Logs and temporary state
+*.log
+*.pid
+lessons.state.json
+lessons.hook.log
+exploit-report.txt
+
+# Shortcut made on your PC
+*.lnk
+
+# Backups
+*.bak
+*.backup
+
+# Settings copied on every start
+.claude/settings.json
+.claude/commands/
+
+# Private notes and test folders
+test/
+train/
+undo/
+
+# Old helper scripts
+setup_ui.py
+run_pipeline.py
+run.js
+mac-look.json
+
+# Windows / editors
+Thumbs.db
+Desktop.ini
+.obsidian/
