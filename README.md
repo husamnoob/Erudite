@@ -35,7 +35,7 @@ Never share your key with anyone or paste it into a chat.
 | `/exploit` | Attacks your own game, ranks the holes, then fixes them |
 | `/huhgame` | Scrambles your game's client code so it is harder to read (backs up first) |
 | `/rollback` | Undoes the last change Erudite made |
-| `/studui` | Builds bright cartoon "stud style" menus (shops, buttons, money counters) |
+| `/stud-ui` | Builds bright cartoon "stud style" menus (shops, buttons, money counters) |
 
 ## Lessons
 
