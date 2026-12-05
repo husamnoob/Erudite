@@ -51,7 +51,9 @@ When you tell Erudite it was wrong, or it uses a tool that does not exist, it mu
 ## Extra Note
 
 i am making a new cli for erudite instead of claude code so v1.2 might take a while it'll be a cool cli for now its pancake cli which will have a seperate repo  then,
-i will merge it into erudite to make a erudite cli!
+i will merge it into erudite to make a erudite cli! here is a sneak peak
+<img width="1098" height="390" alt="image" src="https://github.com/user-attachments/assets/de8aa7f9-cdf4-4ef1-babe-1b772f3481b5" />
+
 
 ## License
 
