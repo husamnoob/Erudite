@@ -48,6 +48,11 @@ When you tell Erudite it was wrong, or it uses a tool that does not exist, it mu
 - If Windows blocks a file, unblock the zip first (step 1).
 - The card-maker-prompt.txt is a prompt for other AIs to make cards.
 
+## Extra Note
+
+i am making a new cli for erudite instead of claude code so v1.2 might take a while it'll be a cool cli for now its pancake cli which will have a seperate repo  then,
+i will merge it into erudite to make a erudite cli!
+
 ## License
 
 Free for noncommercial use. You may use, change and share Erudite for noncommercial purposes, as long as you keep the notice that credits **Eggmaster** (@husamnoob) as the original creator. You may not sell it or use it commercially. Full terms are in `LICENSE`. Other people's work included here keeps its own license: see `THIRD-PARTY-LICENSES.md`.
